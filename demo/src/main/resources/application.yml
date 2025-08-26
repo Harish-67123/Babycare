@@ -1,0 +1,17 @@
+spring:
+  profiles:
+    active: dev
+  application:
+    name: babycare-backend
+
+server:
+  port: 8080
+
+jwt:
+  secret: mySecretKey
+  expiration: 86400000 # 24 hours in milliseconds
+
+logging:
+  level:
+    com.babycare: DEBUG
+    org.springframework.security: DEBUG
